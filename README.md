@@ -89,7 +89,7 @@ AIML-ML-DL-Practicals/
 
 **Bhavana Narayan Lokhande**
 
-Artificial Intelligence & Machine Learning Student
+Artificial Intelligence & Machine Learning Student.
 
 ---
 
